@@ -1,7 +1,7 @@
-* Installation
+* [[Installation]]
 
-* Settings
+* [[Settings]]
 
-* ArchitectureOverview
+* [[Architecture Overview]]
 
 * [[検討中]]
